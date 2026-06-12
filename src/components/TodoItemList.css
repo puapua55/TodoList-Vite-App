@@ -1,0 +1,16 @@
+.loading-box,
+.error-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 5rem;
+    font-size: 1rem;
+}
+
+.loading-box {
+    color: #22b8cf;
+}
+
+.error-box {
+    color: #e03131;
+}
